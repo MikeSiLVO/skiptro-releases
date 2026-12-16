@@ -76,7 +76,7 @@ Responses are JSON with camelCase field names. Times are UTC in ISO 8601. Positi
 | `folders` | Each library folder the show was found in: `id`, `libraryId`, `libraryName`, `folderPath`, `seasonCount`, `episodeCount`, and `hasIgnoreMarker` for a folder holding a `.skiptro.ignore` file |
 | `signatureSeason`, `signatureConfidence` | The season and confidence of the stored intro signature, or `null` without one |
 
-`GET /api/shows/{id}` returns the show with `overview`, `status` (from TMDB), `analysisWindowSeconds` (the show's search window, or `null` for the default) and a `seasons` list:
+`GET /api/shows/{id}` returns the show with `overview`, `status` (from TMDB), `analysisWindowSeconds` (the show's search window, or `null` for the default), `skipEndOffsetSeconds` (how many seconds after the intro its skips end, negative for earlier, or `null` when off) and a `seasons` list:
 
 | Field | Meaning |
 |---|---|

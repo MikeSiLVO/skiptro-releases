@@ -2,6 +2,8 @@
 
 Skiptro writes its results as files next to your media. Each format is optional and can be turned on in Settings or with the matching command-line flag. Times are in seconds unless a format says otherwise.
 
+A show with its own [skip timing](../README.md#skip-timing) gets that earlier or later end in its skip file, EDL and chapter file. Theme audio keeps the whole intro.
+
 ## Skip file (`.skiptro.json`)
 
 One file per episode, named after the video: `Episode.mkv` gets `Episode.skiptro.json` in the same folder. This is what the companion Kodi add-on reads.
@@ -22,7 +24,7 @@ One file per episode, named after the video: `Episode.mkv` gets `Episode.skiptro
 | Field | Meaning |
 |---|---|
 | `intro.start` | Where the intro starts, rounded to 0.1s |
-| `intro.end` | Where the intro ends, rounded to 0.1s. Missing when no end could be found; treat the intro as having no known end |
+| `intro.end` | Where the skip ends, rounded to 0.1s. Missing when no end could be found; treat the intro as having no known end |
 | `skiptro.confidence` | 0 to 1. Higher means more episodes in the season agreed on this intro |
 | `skiptro.version` | Skiptro version that wrote the file |
 

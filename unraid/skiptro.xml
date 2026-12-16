@@ -20,6 +20,20 @@
   <Changes>
 [center][b]Skiptro Change Log[/b][/center]
 
+[b]v1.5.0[/b]
+Each show can end its skips a few seconds earlier or later, Activity shows the day, and the web UI is easier to use on a phone.
+
+[u]Export[/u]
+- **Skip timing per show**: end the skip up to 10 seconds before or after the intro ends, to keep a closing quote on screen or skip a title card too. Set it on the show's page, which also updates the skip, chapter and EDL files already exported, or with `skiptro show skip-timing <show-path> <seconds>`. Requested by lchegde (skiptro-releases#10).
+
+[u]Web UI[/u]
+- **Activity shows the day**: jobs and the log say Today, Yesterday or the date. Requested by bobrap.
+- **Activity log**: brighter text, easier to read on a dim screen.
+- **Phones**: larger buttons, links and fields to tap, and no more tiny text on labels and badges. The Shows page no longer scrolls sideways on narrow screens.
+
+[u]Bundled[/u]
+- **ASP.NET Core 10.0.16**: fixes a high severity security flaw in the web server.
+
 [b]v1.4.0[/b]
 More seasons find their intro, new shows are matched on TMDB after a scan, and a season with no intro says why.
 
@@ -62,11 +76,6 @@ More seasons find their intro, new shows are matched on TMDB after a scan, and a
 [u]Bundled[/u]
 - **FFmpeg 9.0.2** on every platform.
 - **FFmpeg license**: the notices state GPL version 3, and the full text ships in the ffmpeg folder.
-
-[b]v1.3.1[/b]
-
-[u]CLI[/u]
-- **`show window` takes minutes**: it asked for seconds while the web UI offered minutes, so the same setting wanted a different unit depending on where you set it. `skiptro show window "/path/to/Show" 30` now means 30 minutes.
   </Changes>
 
   <Config Name="WebUI" Target="8585" Default="8585" Mode="tcp"
