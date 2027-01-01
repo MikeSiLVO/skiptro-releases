@@ -52,10 +52,9 @@ Works from your phone too:
 | Windows | x64 | Yes |
 | Linux | x64 | Yes |
 | Linux | ARM64 (Raspberry Pi) | Yes |
-| macOS | x64 (Intel) | Yes |
 | macOS | ARM64 (Apple Silicon) | Yes |
 
-All releases include FFmpeg 9.0 bundled, no additional dependencies required.
+All releases include FFmpeg 9.0 bundled, no additional dependencies required. There is no download for Intel Macs.
 
 ## Installation
 

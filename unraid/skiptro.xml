@@ -20,6 +20,13 @@
   <Changes>
 [center][b]Skiptro Change Log[/b][/center]
 
+[b]v1.5.1[/b]
+Intel Macs are no longer supported, and the tray app starts on Apple Silicon Macs again.
+
+[u]macOS[/u]
+- **Intel Macs are no longer supported**: there is no Intel download from this version on. A library Skiptro needs has dropped Intel Macs, and 1.4.0 and 1.5.0 already did not start on them.
+- **Tray app**: it crashed at startup in 1.4.0 and 1.5.0.
+
 [b]v1.5.0[/b]
 Each show can end its skips a few seconds earlier or later, Activity shows the day, and the web UI is easier to use on a phone.
 
@@ -61,21 +68,6 @@ More seasons find their intro, new shows are matched on TMDB after a scan, and a
 
 [u]Docs[/u]
 - **Output formats and REST API**: documented in the docs folder of the public repo.
-
-[b]v1.3.2[/b]
-
-[u]Detection[/u]
-- **Whole seasons with no intro found**: short partial matches could outnumber the real intro matches and hide the intro. Seen on The Big Bang Theory seasons 10-12. Reported by daveh077.
-
-[u]Web UI[/u]
-- **Season Rescan**: always rescans the season. It did nothing on a season where no intro was found.
-
-[u]CLI[/u]
-- **`--no-position` removed**: it had no effect.
-
-[u]Bundled[/u]
-- **FFmpeg 9.0.2** on every platform.
-- **FFmpeg license**: the notices state GPL version 3, and the full text ships in the ffmpeg folder.
   </Changes>
 
   <Config Name="WebUI" Target="8585" Default="8585" Mode="tcp"
